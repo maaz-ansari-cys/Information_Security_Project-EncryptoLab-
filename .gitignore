@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+encrypto_lab_log.txt
