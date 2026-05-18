@@ -553,7 +553,7 @@ Maaz Ansari & EncryptoLab Development Team
 ## Support & Feedback
 
 For issues, suggestions, or improvements, please refer to the application's Help section or contact the development team.
-https:maazansari.vercel.app/contact
+https://maazansari.vercel.app/contact
 
 ---
 
